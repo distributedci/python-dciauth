@@ -59,7 +59,5 @@ setuptools.setup(
         "Programming Language :: Python :: 3",
         "Topic :: Security :: Cryptography",
     ],
-    cmdclass={
-        "sdist": sdist,
-    },
+    cmdclass={} if sdist is None else {"sdist": sdist},
 )
